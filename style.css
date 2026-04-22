@@ -1,0 +1,226 @@
+body {
+    background: linear-gradient(135deg, #eafffb, #d7fffb, #c9f7f5, #eafcff);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    color: #124b50;
+}
+
+.turquoise-navbar {
+    background: linear-gradient(90deg, #0f9b8e, #12c2b0, #48e5c2);
+    box-shadow: 0 8px 24px rgba(18, 194, 176, 0.25);
+}
+
+.navbar-brand {
+    font-size: 1.35rem;
+    letter-spacing: 0.5px;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, rgba(15,155,142,0.95), rgba(72,229,194,0.92));
+    color: white;
+    border-radius: 28px;
+    padding: 60px 35px;
+    box-shadow: 0 14px 35px rgba(15, 155, 142, 0.22);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+    right: -60px;
+    top: -60px;
+}
+
+.hero-section::after {
+    content: "";
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.12);
+    left: -40px;
+    bottom: -40px;
+}
+
+.hero-section * {
+    position: relative;
+    z-index: 2;
+}
+
+.page-title {
+    color: #0f6f6c;
+    font-weight: 800;
+}
+
+.glass-card,
+.form-card,
+.info-card,
+.table-card,
+.dashboard-card {
+    background: rgba(255, 255, 255, 0.92);
+    border: none;
+    border-radius: 24px;
+    box-shadow: 0 12px 30px rgba(15, 155, 142, 0.12);
+}
+
+.form-card .card-header,
+.section-header {
+    background: linear-gradient(90deg, #0f9b8e, #13c7b4);
+    color: white;
+    border-radius: 24px 24px 0 0 !important;
+    font-weight: 700;
+}
+
+.btn-turquoise {
+    background: linear-gradient(90deg, #0f9b8e, #18c9b7);
+    color: white;
+    border: none;
+}
+
+.btn-turquoise:hover {
+    color: white;
+    opacity: 0.93;
+}
+
+.btn-ocean {
+    background: linear-gradient(90deg, #1fa2ff, #12d8fa);
+    color: white;
+    border: none;
+}
+
+.btn-ocean:hover {
+    color: white;
+    opacity: 0.93;
+}
+
+.btn-magic {
+    background: linear-gradient(90deg, #43e97b, #38f9d7);
+    color: #0d4f4b;
+    border: none;
+    font-weight: 700;
+}
+
+.btn-magic:hover {
+    color: #0d4f4b;
+    opacity: 0.93;
+}
+
+.form-control,
+.form-select {
+    border-radius: 14px;
+    padding: 11px 14px;
+    border: 1px solid #bcebe5;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #12c2b0;
+    box-shadow: 0 0 0 0.2rem rgba(18, 194, 176, 0.18);
+}
+
+.footer-turquoise {
+    background: linear-gradient(90deg, #0f6f6c, #0f9b8e);
+    color: white;
+    padding: 28px 0;
+}
+
+.mini-card {
+    border-radius: 22px;
+    padding: 24px;
+    color: white;
+    box-shadow: 0 10px 24px rgba(15,155,142,0.14);
+}
+
+.box-one { background: linear-gradient(135deg, #0f9b8e, #18c9b7); }
+.box-two { background: linear-gradient(135deg, #1fa2ff, #12d8fa); }
+.box-three { background: linear-gradient(135deg, #43e97b, #38f9d7); color: #0d4f4b; }
+.box-four { background: linear-gradient(135deg, #11998e, #38ef7d); }
+
+.status-badge {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.status-pending {
+    background: #fff3cd;
+    color: #7a5a00;
+}
+
+.status-printing {
+    background: #cfefff;
+    color: #0b5f84;
+}
+
+.status-ready {
+    background: #d7ffe8;
+    color: #0b7a43;
+}
+
+.status-completed {
+    background: #dbe9ff;
+    color: #2455a6;
+}
+
+.status-rejected {
+    background: #ffd8df;
+    color: #a61d3c;
+}
+
+.info-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0f9b8e, #48e5c2);
+    color: white;
+    font-weight: 800;
+    font-size: 1.3rem;
+    margin-bottom: 14px;
+}
+
+.empty-box {
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(15,155,142,0.08);
+}
+
+.table thead {
+    background: linear-gradient(90deg, #0f9b8e, #13c7b4);
+    color: white;
+}
+
+.table tbody tr:hover {
+    background-color: #f1fffd;
+}
+
+.note-box {
+    background: #edfffb;
+    border-left: 5px solid #12c2b0;
+    border-radius: 14px;
+    padding: 14px 16px;
+}
+
+.subtitle-text {
+    opacity: 0.95;
+    font-style: italic;
+}
+
+.home-logo {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
